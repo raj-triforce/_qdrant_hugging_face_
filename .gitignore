@@ -1,0 +1,152 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Package caches
+pip-wheel-metadata/
+*.egg
+.python-version
+
+
+# ==========================
+# Virtual Environments
+# ==========================
+venv/
+env/
+.venv/
+ENV/
+
+# Conda
+.conda/
+
+
+# ==========================
+# Environment Variables / Secrets
+# ==========================
+.env
+.env.*
+*.env
+
+# API keys / credentials
+*.key
+*.pem
+secrets/
+credentials/
+
+
+# ==========================
+# Jupyter Notebook
+# ==========================
+.ipynb_checkpoints/
+
+
+# ==========================
+# Hugging Face
+# ==========================
+
+# Hugging Face cache
+.cache/
+huggingface/
+.huggingface/
+
+# Downloaded models
+models/
+model/
+checkpoints/
+
+# Transformers cache
+transformers_cache/
+sentence_transformers/
+
+
+# ==========================
+# Qdrant Vector Database
+# ==========================
+
+# Local Qdrant storage
+qdrant_storage/
+qdrant_data/
+.qdrant/
+
+# Docker volume mounts
+storage/
+
+
+# ==========================
+# Vector DB / Embeddings
+# ==========================
+
+# Generated embeddings
+embeddings/
+vectors/
+vector_store/
+
+# FAISS indexes (if used)
+*.faiss
+
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+
+
+# ==========================
+# Experiment Outputs
+# ==========================
+experiments/output/
+outputs/
+results/
+runs/
+
+
+# ==========================
+# IDE
+# ==========================
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+
+# ==========================
+# OS Files
+# ==========================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+
+# ==========================
+# Docker
+# ==========================
+docker-compose.override.yml
+
+
+# ==========================
+# Temporary files
+# ==========================
+*.tmp
+*.temp
+*.bak
+*.swp
